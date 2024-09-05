@@ -1,11 +1,11 @@
-Install the C# script template [CSharpInteractive.Templates](https://www.nuget.org/packages/CSharpInteractive.Templates)
+## Installing .NET tool [![NuGet csi](https://img.shields.io/nuget/v/dotnet-csi)](https://www.nuget.org/packages/dotnet-csi)
+
+```shell
+dotnet tool install dotnet-csi -g
+```
+
+## Installing a build project template [![NuGet csi](https://img.shields.io/nuget/v/CSharpInteractive.Templates)](https://www.nuget.org/packages/CSharpInteractive.Templates)
 
 ```shell
 dotnet new install CSharpInteractive.Templates
-```
-
-Create a console project *__Build__* containing a script from the template *__build__*
-
-```shell
-dotnet new build -o ./Build
 ```
